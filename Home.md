@@ -10,4 +10,4 @@
 
 [2.1 - Cisco Router and Switch Setup](https://github.com/GrantGremillion/Home-Networking-Labs/wiki/2.1-%E2%80%90-Cisco-Router-and-Switch-Setup)
 
-[2.2 - Configuring DHCP](https://github.com/GrantGremillion/Home-Networking-Labs/wiki/1.2-%E2%80%90-Software-Setup-and-System-Preparation)
+[2.2 - Configuring DHCP](https://github.com/GrantGremillion/Home-Networking-Labs/wiki/2.2-%E2%80%90-Configuring-DHCP)
