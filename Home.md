@@ -12,5 +12,5 @@
 
 [2.2 - Configuring DHCP](https://github.com/GrantGremillion/Home-Networking-Labs/wiki/2.2-%E2%80%90-Configuring-DHCP)
 
-[2.3 - Ping Tests](https://github.com/GrantGremillion/Home-Networking-Labs/wiki/2.3-%E2%80%90-Ping-Tests)
+[2.3 - DHCP Reservation](https://github.com/GrantGremillion/Home-Networking-Labs/wiki/2.3-%E2%80%90-DHCP-Reservation)
 
