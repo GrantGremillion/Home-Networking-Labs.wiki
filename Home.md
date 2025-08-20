@@ -14,11 +14,10 @@
 
 [2.3 - DHCP Reservation](https://github.com/GrantGremillion/Home-Networking-Labs/wiki/2.3-%E2%80%90-DHCP-Reservation)
 
-## Lab 3 - Network Packet Analysis
+## Lab 3 - Network Traffic Analysis
 
-[3.1 - Commands](https://github.com/GrantGremillion/Home-Networking-Labs/wiki/2.1-%E2%80%90-Cisco-Router-and-Switch-Setup)
+[3.1 - Traceroute & Scanning with Nmap](https://github.com/GrantGremillion/Home-Networking-Labs/wiki/3.1-%E2%80%90-Traceroute-&-Scanning-with-Nmap)
 
-[3.2 - Packet Analysis](https://github.com/GrantGremillion/Home-Networking-Labs/wiki/2.2-%E2%80%90-Configuring-DHCP)
+[3.2 - Packet Capture and Analysis with Wireshark](https://github.com/GrantGremillion/Home-Networking-Labs/wiki/3.2-%E2%80%90-Packet-Capture-and-Analysis-with-Wireshark)
 
-[3.3 - DHCP Reservation](https://github.com/GrantGremillion/Home-Networking-Labs/wiki/2.3-%E2%80%90-DHCP-Reservation)
 
