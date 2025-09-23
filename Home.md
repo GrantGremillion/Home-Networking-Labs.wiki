@@ -22,7 +22,7 @@
 
 ## Lab 4 - VLAN Implementation
 
-[4.1 - Creating VLANs](https://github.com/GrantGremillion/Home-Networking-Labs/wiki/3.1-%E2%80%90-Traceroute-&-Scanning-with-Nmap)
+[4.1 - Creating VLANs](https://github.com/GrantGremillion/Home-Networking-Labs/wiki/4.1-%E2%80%90-Creating-VLANs)
 
 [4.2 - Inter VLAN Routing](https://github.com/GrantGremillion/Home-Networking-Labs/wiki/3.2-%E2%80%90-Packet-Capture-and-Analysis-with-Wireshark)
 
