@@ -26,4 +26,8 @@
 
 [4.2 - Extending VLANs Across Multiple Switches](https://github.com/GrantGremillion/Home-Networking-Labs/wiki/4.2-%E2%80%90-Extending-VLANs-Across-Multiple-Switches)
 
+## Lab 5 - Wireless Network Access 
+
+[5.1 - Wireless Access Point](https://github.com/GrantGremillion/Home-Networking-Labs/wiki/5.1-Wireless-Network-Access)
+
 
