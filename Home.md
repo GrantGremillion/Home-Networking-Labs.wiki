@@ -28,6 +28,12 @@
 
 ## Lab 5 - Wireless Network Access 
 
-[5.1 - Wireless Access Point](https://github.com/GrantGremillion/Home-Networking-Labs/wiki/5.1-Wireless-Network-Access)
+[5.1 - Wireless Access Point Installation](https://github.com/GrantGremillion/Home-Networking-Labs/wiki/5.1-%E2%80%90-Wireless-Access-Point-Installation)
+
+[5.2 - Extra Preparations](https://github.com/GrantGremillion/Home-Networking-Labs/wiki/5.2-%E2%80%90-Extra-Preparations)
+
+[5.3 - SSID Setup](https://github.com/GrantGremillion/Home-Networking-Labs/wiki/5.3-%E2%80%90-SSID-Setup)
+
+
 
 
